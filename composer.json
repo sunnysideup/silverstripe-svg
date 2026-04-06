@@ -1,16 +1,20 @@
 {
-    "name": "stevie-mayhew/silverstripe-svg",
-    "type": "silverstripe-vendormodule",
-    "description": "Basic SVG support for SilverStripe",
-    "keywords": ["silverstripe", "svg", "template"],
-    "license": "MIT",
-    "authors": [
-        {
-            "name": "Stevie Mayhew",
-            "email": "stevie@stevie.co.nz"
-        }
-    ],
-    "require": {
-        "silverstripe/framework": "^4.0"
+  "name": "stevie-mayhew/silverstripe-svg",
+  "type": "silverstripe-vendormodule",
+  "description": "Basic SVG support for SilverStripe",
+  "keywords": [
+    "silverstripe",
+    "svg",
+    "template"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Stevie Mayhew",
+      "email": "stevie@stevie.co.nz"
     }
+  ],
+  "require": {
+    "silverstripe/framework": "^4.0"
+  }
 }
